@@ -11,14 +11,14 @@
 <meta property="og:title" content="企業情報｜Navolio（ナヴォリオ）">
 <meta property="og:description" content="名前の由来、代表あいさつ、お客様へのお約束、事業者情報をご紹介します。">
 <meta property="og:url" content="https://navolio.net/about/">
-<meta property="og:image" content="https://navolio.net/assets/img/ogp.png?v=2">
+<meta property="og:image" content="https://navolio.net/assets/img/ogp.png?v=6">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://navolio.net/about/">
 <link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Overpass:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=6">
+<link rel="stylesheet" href="../style.css?v=12">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -30,72 +30,42 @@
       <span>NAVOLIO<small>ナヴォリオ</small></span>
     </a>
     <nav class="nav" id="nav" aria-label="メインメニュー">
-      <a href="../#business">事業紹介</a>
-      <a href="../#process">ご依頼の流れ</a>
+      <a href="../#business">事業</a>
       <a href="../about/" aria-current="page">企業情報</a>
-      <a class="btn plain" href="#contact">相談する</a>
+      <a class="btn plain" href="#contact">お問い合わせ</a>
     </nav>
     <button class="menu" type="button" aria-controls="nav" aria-expanded="false"><i></i><i></i><span class="sr">メニュー</span></button>
   </div>
 </header>
 
 <main id="main">
-
-<section class="head" style="--c:var(--shu)">
-  <div class="head__ring" aria-hidden="true"></div>
-  <div class="wrap">
-    <h1 style="margin-top:0">企業情報</h1>
-    <p class="txt">ナヴォリオは、「案内する」「導く」という意味のNaviと、幅広い事業を表すOlioを組み合わせた名前です。</p>
+<h1 class="sr">企業情報</h1><section class="shu" id="name"><h2 class="sr">名前の由来</h2><div class="name"><div><b aria-hidden="true">NAV</b><p><strong>Navi</strong>案内する</p></div><div><b aria-hidden="true">OLIO</b><p><strong>Olio</strong><span class="five" aria-hidden="true"><i class="c-web"></i><i class="c-boss"></i><i class="c-loca"></i><i class="c-rep"></i><i class="c-ai"></i></span>いろいろな事業</p></div></div></section><section class="band" id="policy"><div class="wrap"><ul class="tiles"><li><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M25 25l8-6v27"/></svg><b>小さく始める</b></li><li><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 56V38M32 56V24M52 56V8"/></svg><b>数字で報告</b></li><li><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 34l13 13 27-30"/></svg><b>決めるのはお客様</b></li></ul></div></section><section class="band" id="company"><div class="wrap side"><h2>企業情報</h2><dl class="info"><div><dt>事業者名</dt><dd>NAVOLIO ENTERPRISE<span class="nw">（ナヴォリオ・エンタープライズ）</span></dd></div><div><dt>代表</dt><dd>藤波 圭佑</dd></div><div><dt>所在地</dt><dd>〒305-0861 茨城県つくば市谷田部2047 <span class="nw">セレンディップハウス2A-102</span></dd></div><div><dt>事業内容</dt><dd>Web集客、手書きDMの発送代行、業者紹介、風評対策、業務改善・AI導入支援</dd></div></dl></div></section><section class="talk" id="contact">
+  <div class="talk__in">
+    <h2><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="14" width="52" height="37" rx="3"/><path d="M7 17l25 20 25-20"/></svg> お問い合わせ</h2>
+    <form class="form" id="form" novalidate>
+      <fieldset class="topic"><legend>どの事業について</legend><div>
+        <label class="c-web"><input type="radio" name="topic" value="Web集客"><span><i class="sym" aria-hidden="true">W</i>Web集客</span></label>
+        <label class="c-boss"><input type="radio" name="topic" value="ボスレター"><span><i class="sym" aria-hidden="true">B</i>ボスレター</span></label>
+        <label class="c-loca"><input type="radio" name="topic" value="ロカサポ"><span><i class="sym" aria-hidden="true">L</i>ロカサポ</span></label>
+        <label class="c-rep"><input type="radio" name="topic" value="風評対策"><span><i class="sym" aria-hidden="true">R</i>風評対策</span></label>
+        <label class="c-ai"><input type="radio" name="topic" value="業務改善・AI"><span><i class="sym" aria-hidden="true">A</i>業務改善・AI</span></label>
+        <label class="c-any"><input type="radio" name="topic" value="まだ決めていない" checked><span><i class="sym" aria-hidden="true">?</i>まだ決めていない</span></label>
+      </div></fieldset>
+      <div class="form__row"><label for="f-company">会社名</label><input id="f-company" name="company" type="text" autocomplete="organization" maxlength="100"></div>
+      <div class="form__row"><label for="f-name">お名前<em>必須</em></label><input id="f-name" name="name" type="text" autocomplete="name" maxlength="60" required></div>
+      <div class="form__row"><label for="f-email">メールアドレス<em>必須</em></label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+      <div class="form__row"><label for="f-tel">電話番号</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" maxlength="30"></div>
+      <div class="form__row form__row--w"><label for="f-note">内容<em>必須</em></label><textarea id="f-note" name="note" rows="6" maxlength="1800" required></textarea></div>
+      <div class="hp" aria-hidden="true"><label>ホームページ<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <label class="agree"><input type="checkbox" name="agree" required><span><a href="../privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意する</span></label>
+      <p class="form__err" role="alert" hidden></p>
+      <button class="send" type="submit">送信する</button>
+    </form>
+    <div class="done" id="done" tabindex="-1" hidden><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 34l13 13 27-30"/></svg><h3>送信しました</h3><p>メールでお返事します。</p></div>
+    <p class="mail__adr"><a href="mailto:support@local-support.jp">support@local-support.jp</a><button class="copy" type="button" data-copy="support@local-support.jp">アドレスをコピー</button></p>
   </div>
 </section>
-
-<section class="band" id="message">
-  <div class="wrap side">
-    <h2>代表あいさつ</h2>
-    <div class="prose">
-      <p>会社を経営していると、広告や営業、業者選び、口コミへの対応、日々の業務など、決めなければならないことがたくさんあります。比べる材料が少ないまま決めるのは、不安なものだと思います。</p>
-      <p>ナヴォリオでは、まずお話を伺い、判断に必要な数字や選択肢をお出しします。そのうえで、いくつかの事業の中からお役に立てるものをご案内します。</p>
-      <p>何から相談すればいいか分からないという方も、お気軽にご連絡ください。</p>
-      <p class="sign"><small>代表</small>藤波 圭佑</p>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="policy">
-  <div class="wrap side">
-    <h2>お客様へのお約束</h2>
-    <dl class="can">
-      <div><dt>判断の材料をお出しします</dt><dd>数字や比較の資料をお見せしたうえで、ご提案します。</dd></div>
-      <div><dt>無理におすすめすることはありません</dt><dd>依頼するかどうかも、続けるかどうかも、お客様に決めていただきます。</dd></div>
-      <div><dt>できないことは事前にお伝えします</dt><dd>効果が見込めない場合や対応できない場合は、お引き受けする前にお伝えします。</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="band" id="company">
-  <div class="wrap side">
-    <h2>事業者情報</h2>
-    <dl class="info">
-      <div><dt>事業者名</dt><dd>NAVOLIO ENTERPRISE<span class="nw">（ナヴォリオ・エンタープライズ）</span></dd></div>
-      <div><dt>代表</dt><dd>藤波 圭佑</dd></div>
-      <div><dt>所在地</dt><dd>〒305-0861<br>茨城県つくば市谷田部2047 <span class="nw">セレンディップハウス2A-102</span></dd></div>
-      <div><dt>事業内容</dt><dd><ul><li>Web集客（リスティング広告の運用・SNS運用・LP制作）</li><li>手書きDMの発送代行「ボスレター」</li><li>業者紹介「ロカサポ」</li><li>風評対策（検索結果・口コミ・生成AIの回答の調査と対策）</li><li>業務改善・AI導入支援</li></ul></dd></div>
-      <div><dt>お問い合わせ</dt><dd><a href="mailto:support@local-support.jp">support@local-support.jp</a></dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="band ink" id="contact">
-  <div class="wrap">
-    <h2>お気軽にご相談ください</h2>
-    <p class="lead">お困りの内容をメールでお送りください。確認のうえ、こちらからご連絡します。</p>
-    <div class="mail">
-      <a class="btn" href="mailto:support@local-support.jp" data-subject="ご相談">メールで相談する</a>
-      <p class="mail__adr"><a href="mailto:support@local-support.jp">support@local-support.jp</a><button class="copy" type="button" data-copy="support@local-support.jp">アドレスをコピー</button></p>
-    </div>
-  </div>
-</section>
-
+<nav class="other" aria-label="事業"><ul class="slices"><li class="c-web"><a href="../web/"><img src="../assets/img/biz_01.webp" alt="" style="object-position:50% 50%"><span class="sym" aria-hidden="true">W</span><b>Web集客</b></a></li><li class="c-boss"><a href="../bossletter/"><img src="../assets/img/boss/sample_01_front.webp" alt="" style="object-position:42% 50%"><span class="sym" aria-hidden="true">B</span><b>ボスレター</b></a></li><li class="c-loca"><a href="../locasupo/"><img src="../assets/img/loca/gaiheki-toso.webp" alt="" style="object-position:82% 50%"><span class="sym" aria-hidden="true">L</span><b>ロカサポ</b></a></li><li class="c-rep"><a href="../reputation/"><img src="../assets/img/biz_04.webp" alt="" style="object-position:45% 50%"><span class="sym" aria-hidden="true">R</span><b>風評対策</b></a></li><li class="c-ai"><a href="../ai/"><img src="../assets/img/biz_05.webp" alt="" style="object-position:38% 50%"><span class="sym" aria-hidden="true">A</span><b>業務改善・AI</b></a></li></ul></nav>
 </main>
 
 <footer class="ft">
@@ -105,12 +75,12 @@
       <span>NAVOLIO<small>ナヴォリオ</small></span>
     </a>
     <nav aria-label="フッターメニュー">
-      <a href="../web/">Web集客</a><a href="../bossletter/">ボスレター</a><a href="../locasupo/">ロカサポ</a><a href="../reputation/">風評対策</a><a href="../ai/">業務改善・AI導入支援</a><a href="../about/">企業情報</a>
+      <a href="../web/">Web集客</a><a href="../bossletter/">ボスレター</a><a href="../locasupo/">ロカサポ</a><a href="../reputation/">風評対策</a><a href="../ai/">業務改善・AI導入支援</a><a href="../about/">企業情報</a><a href="../privacy/">プライバシーポリシー</a>
     </nav>
     <small class="copyr">© <span id="yr">2026</span> NAVOLIO ENTERPRISE</small>
   </div>
 </footer>
 
-<script src="../main.js?v=4" defer></script>
+<script src="../main.js?v=6" defer></script>
 </body>
 </html>

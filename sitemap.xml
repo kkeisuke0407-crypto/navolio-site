@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://navolio.net/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://navolio.net/web/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://navolio.net/bossletter/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://navolio.net/locasupo/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://navolio.net/reputation/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://navolio.net/ai/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://navolio.net/about/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://navolio.net/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://navolio.net/web/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://navolio.net/bossletter/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://navolio.net/locasupo/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://navolio.net/reputation/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://navolio.net/ai/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://navolio.net/about/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://navolio.net/privacy/</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>

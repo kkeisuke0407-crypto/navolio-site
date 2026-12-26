@@ -11,14 +11,14 @@
 <meta property="og:title" content="風評対策（検索結果・口コミ・生成AIの回答）｜Navolio">
 <meta property="og:description" content="社名を検索したときに、間違った情報や古い情報が出ていないか調べて対策します。">
 <meta property="og:url" content="https://navolio.net/reputation/">
-<meta property="og:image" content="https://navolio.net/assets/img/ogp.png?v=2">
+<meta property="og:image" content="https://navolio.net/assets/img/ogp.png?v=6">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://navolio.net/reputation/">
 <link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Overpass:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=6">
+<link rel="stylesheet" href="../style.css?v=12">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -30,82 +30,42 @@
       <span>NAVOLIO<small>ナヴォリオ</small></span>
     </a>
     <nav class="nav" id="nav" aria-label="メインメニュー">
-      <a href="../#business">事業紹介</a>
-      <a href="../#process">ご依頼の流れ</a>
+      <a href="../#business">事業</a>
       <a href="../about/">企業情報</a>
-      <a class="btn plain" href="#contact">相談する</a>
+      <a class="btn plain" href="#contact">お問い合わせ</a>
     </nav>
     <button class="menu" type="button" aria-controls="nav" aria-expanded="false"><i></i><i></i><span class="sr">メニュー</span></button>
   </div>
 </header>
 
 <main id="main">
-
-<section class="head c-rep">
-  <div class="head__ring" aria-hidden="true"></div>
-  <div class="wrap">
-    <p class="head__name"><span class="sym" aria-hidden="true">R</span><span>風評対策<small>検索結果・口コミ・生成AIの回答</small></span></p>
-    <h1>インターネット上の間違った情報を調べて直します。</h1>
-    <p class="txt">社名を検索したときの検索結果や口コミを調べます。最近はAIで会社のことを調べる方もいるため、ChatGPTやGeminiの回答も確認しています。</p>
-    <a class="btn btn--white" href="#contact">風評対策について相談する</a>
+<section class="scene scene--head c-rep"><div class="scene__in"><div class="scene__t"><span class="sym" aria-hidden="true">R</span><h1>風評対策</h1><p>検索・口コミ・AI</p></div><div class="scene__v" role="img" aria-label="検索候補とAIの回答の間違いを直す様子"><div class="stage s-rep" aria-hidden="true"><div class="find"><div class="find__q"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><circle cx="28" cy="28" r="17"/><path d="M41 41l15 15"/></svg><span>見本商事</span></div><p>見本商事 <b>採用</b></p><p class="bad">見本商事 <b>悪い評判</b></p><p>見本商事 <b>アクセス</b></p></div><div class="rev"><i></i><i></i><i></i><i></i><i></i></div><div class="ans"><small>AIの回答</small><p>所在地は<s>旧住所</s><u>今の住所</u>です。</p></div></div></div></div></section><section class="band"><div class="wrap"><ul class="tiles"><li><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="9" width="52" height="16" rx="8"/><path d="M14 38h28M14 52h18"/></svg><b>検索候補</b></li><li><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 7l8 17 18 2-14 12 4 19-16-10-16 10 4-19L6 26l18-2z"/></svg><b>口コミ</b></li><li><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 10h48v32H30L18 54V42H8z"/><path d="M20 26h24"/></svg><b>AIの回答</b></li><li><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M5 32c14-24 40-24 54 0-14 24-40 24-54 0z"/><circle cx="32" cy="32" r="8"/></svg><b>定期チェック</b></li></ul></div></section><section class="talk" id="contact">
+  <div class="talk__in">
+    <h2><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="14" width="52" height="37" rx="3"/><path d="M7 17l25 20 25-20"/></svg> お問い合わせ</h2>
+    <form class="form" id="form" novalidate>
+      <fieldset class="topic"><legend>どの事業について</legend><div>
+        <label class="c-web"><input type="radio" name="topic" value="Web集客"><span><i class="sym" aria-hidden="true">W</i>Web集客</span></label>
+        <label class="c-boss"><input type="radio" name="topic" value="ボスレター"><span><i class="sym" aria-hidden="true">B</i>ボスレター</span></label>
+        <label class="c-loca"><input type="radio" name="topic" value="ロカサポ"><span><i class="sym" aria-hidden="true">L</i>ロカサポ</span></label>
+        <label class="c-rep"><input type="radio" name="topic" value="風評対策" checked><span><i class="sym" aria-hidden="true">R</i>風評対策</span></label>
+        <label class="c-ai"><input type="radio" name="topic" value="業務改善・AI"><span><i class="sym" aria-hidden="true">A</i>業務改善・AI</span></label>
+        <label class="c-any"><input type="radio" name="topic" value="まだ決めていない"><span><i class="sym" aria-hidden="true">?</i>まだ決めていない</span></label>
+      </div></fieldset>
+      <div class="form__row"><label for="f-company">会社名</label><input id="f-company" name="company" type="text" autocomplete="organization" maxlength="100"></div>
+      <div class="form__row"><label for="f-name">お名前<em>必須</em></label><input id="f-name" name="name" type="text" autocomplete="name" maxlength="60" required></div>
+      <div class="form__row"><label for="f-email">メールアドレス<em>必須</em></label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+      <div class="form__row"><label for="f-tel">電話番号</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" maxlength="30"></div>
+      <div class="form__row form__row--w"><label for="f-note">内容<em>必須</em></label><textarea id="f-note" name="note" rows="6" maxlength="1800" required></textarea></div>
+      <div class="hp" aria-hidden="true"><label>ホームページ<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <label class="agree"><input type="checkbox" name="agree" required><span><a href="../privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意する</span></label>
+      <p class="form__err" role="alert" hidden></p>
+      <button class="send" type="submit">送信する</button>
+    </form>
+    <div class="done" id="done" tabindex="-1" hidden><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 34l13 13 27-30"/></svg><h3>送信しました</h3><p>メールでお返事します。</p></div>
+    <p class="mail__adr"><a href="mailto:support@local-support.jp">support@local-support.jp</a><button class="copy" type="button" data-copy="support@local-support.jp">アドレスをコピー</button></p>
   </div>
 </section>
-
-<section class="band">
-  <div class="wrap side">
-    <h2>このような方に</h2>
-    <ul class="when">
-      <li>社名を検索すると、よくない言葉が一緒に表示される</li>
-      <li>口コミにどう返信すればいいか迷っている</li>
-      <li>AIに自社のことを聞いたら、間違った答えが返ってきた</li>
-      <li>古い住所やサービス内容が、ほかのサイトに残っている</li>
-    </ul>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap side">
-    <h2>対応内容</h2>
-    <dl class="can">
-      <div><dt>検索結果とサジェストの対策</dt><dd>社名を検索したときに表示されるページや、検索候補の言葉を調べて対策します。</dd></div>
-      <div><dt>口コミへの対応</dt><dd>口コミの内容を確認し、どのように返信するかを一緒に考えます。</dd></div>
-      <div><dt>AIの回答の確認と修正</dt><dd>ChatGPT、Gemini、GoogleのAIによる概要の回答を確認し、間違いがあれば元の情報を直していきます。</dd></div>
-      <div><dt>定期的な確認とご報告</dt><dd>検索結果やAIの回答は変わることがあるため、定期的に確認してレポートをお送りします。</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <h2>進め方</h2>
-    <ol class="steps" style="--c:var(--rep)">
-      <li><h3>調査</h3><p>検索結果、口コミ、AIの回答を調べて、間違いや古い情報がないか確認します。</p></li>
-      <li><h3>原因の確認</h3><p>間違った情報が、どのページに載っているのかを探します。</p></li>
-      <li><h3>修正</h3><p>公式サイトやよくある質問、ほかのサイトに載っている情報を直します。</p></li>
-      <li><h3>定期確認</h3><p>その後の変化を確認し、レポートでご報告します。</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap side">
-    <h2>関連する事業</h2>
-    <ul class="with">
-      <li class="c-web"><span class="sym" aria-hidden="true">W</span><div><h3>Web集客</h3><p>広告やSNSの運用、LPの制作も行っています。集客とあわせて見直したい場合はご相談ください。</p><a class="go" href="../web/">Web集客について見る</a></div></li>
-    </ul>
-  </div>
-</section>
-
-<section class="band ink" id="contact">
-  <div class="wrap">
-    <h2>風評対策のご相談</h2>
-    <p class="lead">会社名と、気になっている検索結果や口コミの内容をメールでお送りください。確認のうえ、こちらからご連絡します。</p>
-    <div class="mail">
-      <a class="btn" href="mailto:support@local-support.jp" data-subject="風評対策の相談">メールで相談する</a>
-      <p class="mail__adr"><a href="mailto:support@local-support.jp">support@local-support.jp</a><button class="copy" type="button" data-copy="support@local-support.jp">アドレスをコピー</button></p>
-    </div>
-  </div>
-</section>
+<nav class="other" aria-label="ほかの事業"><ul class="slices"><li class="c-web"><a href="../web/"><img src="../assets/img/biz_01.webp" alt="" style="object-position:50% 50%"><span class="sym" aria-hidden="true">W</span><b>Web集客</b></a></li><li class="c-boss"><a href="../bossletter/"><img src="../assets/img/boss/sample_01_front.webp" alt="" style="object-position:42% 50%"><span class="sym" aria-hidden="true">B</span><b>ボスレター</b></a></li><li class="c-loca"><a href="../locasupo/"><img src="../assets/img/loca/gaiheki-toso.webp" alt="" style="object-position:82% 50%"><span class="sym" aria-hidden="true">L</span><b>ロカサポ</b></a></li><li class="c-ai"><a href="../ai/"><img src="../assets/img/biz_05.webp" alt="" style="object-position:38% 50%"><span class="sym" aria-hidden="true">A</span><b>業務改善・AI</b></a></li></ul></nav>
 
 </main>
 
@@ -116,12 +76,12 @@
       <span>NAVOLIO<small>ナヴォリオ</small></span>
     </a>
     <nav aria-label="フッターメニュー">
-      <a href="../web/">Web集客</a><a href="../bossletter/">ボスレター</a><a href="../locasupo/">ロカサポ</a><a href="../reputation/">風評対策</a><a href="../ai/">業務改善・AI導入支援</a><a href="../about/">企業情報</a>
+      <a href="../web/">Web集客</a><a href="../bossletter/">ボスレター</a><a href="../locasupo/">ロカサポ</a><a href="../reputation/">風評対策</a><a href="../ai/">業務改善・AI導入支援</a><a href="../about/">企業情報</a><a href="../privacy/">プライバシーポリシー</a>
     </nav>
     <small class="copyr">© <span id="yr">2026</span> NAVOLIO ENTERPRISE</small>
   </div>
 </footer>
 
-<script src="../main.js?v=4" defer></script>
+<script src="../main.js?v=6" defer></script>
 </body>
 </html>
